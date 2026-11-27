@@ -4,19 +4,22 @@
 
 Lepi-PDF nació para resolver necesidades concretas de trabajo con documentos y reúne funciones de lectura, edición, conversión, organización e impresión en una sola herramienta.
 
-<img width="1182" height="832" alt="image" src="https://github.com/user-attachments/assets/0a104e19-25b0-4051-9ffc-d65c8ab9fed6" />
+<img width="1176" height="617" alt="image" src="https://github.com/user-attachments/assets/59aa1baf-bcbb-43d8-957d-1012861a055f" />
 
 ## Funciones principales
 
-- **Visualización:** abrir archivos PDF, navegar por páginas, buscar texto, aplicar zoom y ajustar al ancho o alto de la ventana.
-- **Edición y anotaciones:** seleccionar y copiar texto, resaltar, agregar textos, fechas, formas y marcas; deshacer y rehacer cambios compatibles.
-- **Organización de páginas:** insertar, eliminar, duplicar, reordenar y rotar páginas.
-- **Membrete y pie de página:** incorporar textos e imágenes, centrarlos y ajustar su tamaño.
-- **Formularios PDF:** completar campos interactivos y guardar una copia del documento.
-- **Conversión:** exportar contenido de un PDF a **Word (.docx)** o **Excel (.xlsx)** para editarlo. La conservación del formato depende de la estructura del PDF original.
-- **Impresión:** configurar páginas, orientación, varias páginas por hoja y doble faz cuando la impresora lo permita.
-- **Vista previa en Windows:** visualizar archivos PDF desde el Explorador de archivos y Outlook clásico, con opciones de zoom, ajuste de página y rotación.
-- **Actualizaciones:** comprobar si hay una nueva versión en GitHub y verificar la integridad de la descarga mediante SHA-256.
+- **Visualización de PDF:** abrir varios documentos en pestañas, navegar por páginas, buscar y copiar texto, aplicar zoom y ajustar la visualización a la ventana.
+- **Edición y anotaciones:** resaltar contenido, agregar textos libres, flechas, formas y marcas. Seleccionar, mover y editar anotaciones, con opciones de deshacer y rehacer.
+- **Organización de páginas:** insertar, eliminar, duplicar, reordenar y rotar páginas de un documento PDF.
+- **Archivos adjuntos:** visualizar y abrir documentos PDF incorporados como adjuntos desde un panel lateral.
+- **Membretes y pies de página:** agregar textos e imágenes personalizadas, ajustar su tamaño y posición.
+- **Formularios PDF:** completar formularios interactivos y guardar los datos ingresados.
+- **Conversión a Word y Excel:** transformar documentos PDF en archivos editables (.docx y .xlsx), procurando conservar textos, imágenes, tablas y distribución original.
+- **Compatibilidad PDF:** guardar copias en PDF 1.4 para sistemas antiguos o PDF/A-1b para conservación documental, mediante conversión visual de las páginas.
+- **Compresión de archivos:** reducir el tamaño de documentos PDF escaneados, con vista previa y comparación del tamaño antes y después.
+- **Impresión avanzada:** seleccionar páginas, orientación, cantidad de páginas por hoja, impresión doble faz, tamaño de papel (A4, Oficio y otros admitidos) y bandejas disponibles. Incluye vista previa y confirmación automática.
+- **Vista previa en Windows:** visualizar archivos PDF desde el Explorador de archivos y Outlook clásico, con zoom, ajuste de página y rotación.
+- **Actualizaciones automáticas:** consultar nuevas versiones publicadas en GitHub y verificar la integridad de las descargas mediante SHA-256.
 
 ## Descargar Lepi-PDF
 
